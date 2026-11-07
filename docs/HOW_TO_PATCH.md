@@ -32,6 +32,27 @@ version's name instead. Delta Patcher changes the file you give it, so always wo
 The game should now be in English, even though the files still say "Japan". Ignore the `.cue`
 files in the patch zip: you only need them to keep several versions in one folder.
 
+## Alternative: Universal Dreamcast Patcher
+
+If you would rather patch in one step, the release also has
+**`Fire.Pro.Wrestling.D.English.Patch.v1.1.UDP-Patches.zip`**, with the same 5 patches as `.dcp` files
+for [Universal Dreamcast Patcher](https://github.com/DerekPascarella/UniversalDreamcastPatcher/releases)
+(UDP, tested with v2.1.8). UDP takes a GDI, a CUE/BIN or a CHD of the Japanese disc, so it also works
+if your disc is not the 50-file BIN/CUE. Unzip it; the patches are named like the xdelta ones:
+
+- `Fire Pro Wrestling D - English v1.1 (Real Names).dcp` and `(Parody).dcp`
+- the same with `All Unlocked`: `(Real Names All Unlocked).dcp` and `(Parody All Unlocked).dcp`
+- `Fire Pro Wrestling D - Japanese v1.1 (All Unlocked).dcp`, the Japanese game with the unlocks
+
+1. Open Universal Dreamcast Patcher and go to the patching tab.
+2. **Source disc image:** your Japanese disc's `.cue` (or `.gdi`, `.chd`). UDP leaves the original alone.
+3. **Patch file:** the `.dcp` you want, for example `Fire Pro Wrestling D - English v1.1 (Real Names).dcp`.
+4. **Output folder:** any folder. **Patched disc image format:** the one your emulator wants.
+5. Click **Apply Patch**. The patched disc is written to a subfolder named after the patch file.
+   Open its `.cue`, `.gdi` or `.chd` in your emulator.
+
+Use only one method per disc: do not apply a `.dcp` to a disc that an xdelta patch has changed.
+
 ## If it goes wrong
 
 Most problems come from a mixed-up file or a file that was already patched. The usual fix is to

@@ -54,7 +54,9 @@ holding the move files, as on the original.
 
 ## Downloads
 
-Get the latest zip from the [Releases](../../releases) page. It contains 5 patches. Pick one:
+Get the latest zip from the [Releases](../../releases) page. It contains 5 xdelta patches. Pick one (the same 5 are also in
+`Fire.Pro.Wrestling.D.English.Patch.v1.1.UDP-Patches.zip` as `.dcp` files for
+[Universal Dreamcast Patcher](#how-to-patch)):
 
 | Patch | What you get |
 |---|---|
@@ -75,6 +77,11 @@ You need your own copy of the original Japanese disc. Disc images are not provid
 - Game: *Fire Pro Wrestling D* (Japan), serial T-18805M, a 50-track BIN/CUE dump (Redump).
 - The main track must match: `Fire Pro Wrestling D (Japan) (Track 50).bin`, 112009296 bytes,
   CRC32 `c0114432`, SHA-1 `c6037b763e59b801101b9538cbf3ec406e14490b`.
+
+**Alternative:** the release also has a zip of all 5 patches as `.dcp` files for
+[Universal Dreamcast Patcher](https://github.com/DerekPascarella/UniversalDreamcastPatcher/releases),
+which patches a GDI, CUE/BIN or CHD in one step. See
+[the guide](docs/HOW_TO_PATCH.md#alternative-universal-dreamcast-patcher).
 
 Other xdelta tools work too, such as [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 in a web browser or `xdelta3` on the command line, but the patched files must end up with the
